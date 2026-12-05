@@ -60,7 +60,6 @@ Go backend projects that model real production constraints, not tutorials.
 </td>
 <td width="33%" valign="top">
 
-**Open To**
 
 Backend/SWE internships (2027) and collaboration on Go-based systems.
 
